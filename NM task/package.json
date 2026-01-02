@@ -1,0 +1,11 @@
+{
+  "name": "library-management-app",
+  "version": "1.0.0",
+  "description": "NM–IBM Internship Day 3 – Library Management System using Node.js and JSON",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "J. Maruthipraveen",
+  "license": "ISC"
+}

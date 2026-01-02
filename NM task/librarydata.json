@@ -1,0 +1,82 @@
+[
+  {
+    "bookId": 1,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "isbn": "9780262033848",
+    "category": "Computer Science",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "category": "Software Engineering",
+    "availabilityStatus": "Issued"
+  },
+  {
+    "bookId": 3,
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz",
+    "isbn": "9780073523323",
+    "category": "Database",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 4,
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz",
+    "isbn": "9781118063330",
+    "category": "Operating Systems",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 5,
+    "title": "Computer Networks",
+    "author": "Andrew S. Tanenbaum",
+    "isbn": "9780132126953",
+    "category": "Networking",
+    "availabilityStatus": "Issued"
+  },
+  {
+    "bookId": 6,
+    "title": "Java: The Complete Reference",
+    "author": "Herbert Schildt",
+    "isbn": "9781260440232",
+    "category": "Programming",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 7,
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "isbn": "9781593279288",
+    "category": "Programming",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 8,
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell",
+    "isbn": "9780134610993",
+    "category": "Artificial Intelligence",
+    "availabilityStatus": "Issued"
+  },
+  {
+    "bookId": 9,
+    "title": "Digital Logic and Computer Design",
+    "author": "M. Morris Mano",
+    "isbn": "9780132145107",
+    "category": "Electronics",
+    "availabilityStatus": "Available"
+  },
+  {
+    "bookId": 10,
+    "title": "Data Structures and Algorithms in Java",
+    "author": "Robert Lafore",
+    "isbn": "9780672324536",
+    "category": "Computer Science",
+    "availabilityStatus": "Available"
+  }
+]

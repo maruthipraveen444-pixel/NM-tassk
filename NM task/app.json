@@ -1,0 +1,9 @@
+{
+  "projectTitle": "Library Management System",
+  "developerName": "J. Maruthipraveen",
+  "collegeName": "Jeppiaar Engineering College",
+  "collegeCode": "3108",
+  "department": "Information Technology",
+  "nmId": "d1e927372db0325b5e34b91386e5d2c2",
+  "description": "A simple Node.js and JSON based backend application to manage library book records."
+}
